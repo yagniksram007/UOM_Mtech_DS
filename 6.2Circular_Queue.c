@@ -149,3 +149,14 @@ int main()
 
 // Enter your choice: 3
 // Queue elements: 20 30 40
+
+// Important conditions to remember
+// Condition	Meaning
+// front == -1	Queue is empty
+// (rear + 1) % MAX == front	Queue is full
+// rear = (rear + 1) % MAX	Move rear circularly
+// front = (front + 1) % MAX	Move front circularly
+// front == rear during deletion	Only one element remains
+// Key difference: Unlike a linear queue, a circular queue reuses the vacant positions at the beginning of the array after deletion.
+
+// Time complexity: Enqueue – O(1), Dequeue – O(1), Display – O(n).

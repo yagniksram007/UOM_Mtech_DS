@@ -146,3 +146,18 @@ int main()
 
 // Enter your choice: 3
 // Top element: 20
+
+
+// mportant conditions to remember
+// Condition	Meaning
+// top == -1	Stack is empty
+// top == MAX - 1	Stack is full
+// top++	Insert element (Push)
+// top--	Remove element (Pop)
+// stack[top]	Access top element (Peek)
+// Time Complexity
+// Operation	Complexity
+// Push	O(1)
+// Pop	O(1)
+// Peek	O(1)
+// Display	O(n)
